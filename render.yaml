@@ -4,6 +4,7 @@ databases:
     user: skillshare
     plan: free
     region: singapore
+    ipAllowList: []
 
 services:
   - type: web
