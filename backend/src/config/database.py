@@ -19,6 +19,12 @@ class Settings(BaseSettings):
 
 
 settings = Settings()
+# Render provides PostgreSQL URLs with the generic ``postgresql://`` scheme.
+# This project uses psycopg 3, so make the driver explicit for SQLAlchemy.
+if settings.database_url.startswith("postgresql://"):
+    settings.database_url = settings.database_url.replace(
+        "postgresql://", "postgresql+psycopg://", 1
+    )
 (ROOT / "data").mkdir(exist_ok=True)
 engine = create_engine(
     settings.database_url,

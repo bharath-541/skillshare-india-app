@@ -1,0 +1,25 @@
+databases:
+  - name: skillshare-india-db
+    databaseName: skillshare
+    user: skillshare
+    plan: free
+    region: singapore
+
+services:
+  - type: web
+    name: skillshare-india-api
+    runtime: docker
+    plan: free
+    region: singapore
+    dockerfilePath: ./backend/Dockerfile
+    dockerContext: ./backend
+    healthCheckPath: /health
+    envVars:
+      - key: DATABASE_URL
+        fromDatabase:
+          name: skillshare-india-db
+          property: connectionString
+      - key: CORS_ORIGINS
+        value: https://skillshare-india-bharath.netlify.app
+      - key: SESSION_DAYS
+        value: "7"
