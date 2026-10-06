@@ -1,0 +1,612 @@
+[
+  {
+    "id": "brand",
+    "title": "Design a brand that feels like you",
+    "category": "Design",
+    "level": "Beginner",
+    "teacher": "Ananya Mehta",
+    "role": "Brand Designer & Creative Director",
+    "bio": "Ananya is a Mumbai-based independent designer who helps small businesses find their voice. Her classes turn practical design principles into playful, personal projects.",
+    "image": "design",
+    "description": "From your first moodboard to a memorable visual identity. Build a brand with personality using colour, typography and a little creative courage.",
+    "project": "Create a visual identity for a local café: a moodboard, colour palette, wordmark and one poster. Share your process and explain three design choices.",
+    "students": 0,
+    "rating": 0.0,
+    "lessons": [
+      {
+        "title": "Welcome to your creative practice",
+        "minutes": 4,
+        "videoUrl": "https://flutter.github.io/assets-for-api-docs/assets/videos/bee.mp4"
+      },
+      {
+        "title": "Find your brand’s personality",
+        "minutes": 12,
+        "videoUrl": "https://flutter.github.io/assets-for-api-docs/assets/videos/bee.mp4"
+      },
+      {
+        "title": "Build a moodboard",
+        "minutes": 15,
+        "videoUrl": "https://flutter.github.io/assets-for-api-docs/assets/videos/bee.mp4"
+      },
+      {
+        "title": "Colour with intention",
+        "minutes": 14,
+        "videoUrl": "https://flutter.github.io/assets-for-api-docs/assets/videos/bee.mp4"
+      },
+      {
+        "title": "Typography that speaks",
+        "minutes": 18,
+        "videoUrl": "https://flutter.github.io/assets-for-api-docs/assets/videos/bee.mp4"
+      },
+      {
+        "title": "Bring your identity together",
+        "minutes": 16,
+        "videoUrl": "https://flutter.github.io/assets-for-api-docs/assets/videos/bee.mp4"
+      },
+      {
+        "title": "Share your final project",
+        "minutes": 5,
+        "videoUrl": "https://flutter.github.io/assets-for-api-docs/assets/videos/bee.mp4"
+      }
+    ],
+    "sample": true
+  },
+  {
+    "id": "street",
+    "title": "Street photography: tell your city’s story",
+    "category": "Photography",
+    "level": "Intermediate",
+    "teacher": "Rohan Kapoor",
+    "role": "Photographer & Filmmaker",
+    "bio": "Rohan documents everyday life across Indian cities. Learn his approach to natural light, thoughtful composition and finding stories in ordinary moments.",
+    "image": "photography",
+    "description": "See familiar streets with fresh eyes. Learn to capture light, movement and human stories with the camera you already own.",
+    "project": "Photograph a five-image story of your neighbourhood. Include a wide establishing shot, a portrait, a detail, movement and a closing frame.",
+    "students": 0,
+    "rating": 0.0,
+    "lessons": [
+      {
+        "title": "A new way to see your city",
+        "minutes": 5,
+        "videoUrl": "https://flutter.github.io/assets-for-api-docs/assets/videos/bee.mp4"
+      },
+      {
+        "title": "Light and timing",
+        "minutes": 14,
+        "videoUrl": "https://flutter.github.io/assets-for-api-docs/assets/videos/bee.mp4"
+      },
+      {
+        "title": "Compose with purpose",
+        "minutes": 18,
+        "videoUrl": "https://flutter.github.io/assets-for-api-docs/assets/videos/bee.mp4"
+      },
+      {
+        "title": "Photograph people respectfully",
+        "minutes": 12,
+        "videoUrl": "https://flutter.github.io/assets-for-api-docs/assets/videos/bee.mp4"
+      },
+      {
+        "title": "Edit your visual story",
+        "minutes": 18,
+        "videoUrl": "https://flutter.github.io/assets-for-api-docs/assets/videos/bee.mp4"
+      },
+      {
+        "title": "Your five-frame project",
+        "minutes": 5,
+        "videoUrl": "https://flutter.github.io/assets-for-api-docs/assets/videos/bee.mp4"
+      }
+    ],
+    "sample": true
+  },
+  {
+    "id": "stories",
+    "title": "Write stories people remember",
+    "category": "Writing",
+    "level": "Beginner",
+    "teacher": "Mira Sen",
+    "role": "Writer & Storytelling Coach",
+    "bio": "Mira is a Bengaluru-based writer and editor. She teaches approachable storytelling exercises that help new writers develop an honest, distinctive voice.",
+    "image": "writing",
+    "description": "Turn everyday observations into compelling stories. Find your voice, build believable characters and write a first draft you’ll want to share.",
+    "project": "Write a 500-word story inspired by a real memory. Share your opening paragraph and explain what you want the reader to feel.",
+    "students": 0,
+    "rating": 0.0,
+    "lessons": [
+      {
+        "title": "Everyday stories are everywhere",
+        "minutes": 4,
+        "videoUrl": "https://flutter.github.io/assets-for-api-docs/assets/videos/bee.mp4"
+      },
+      {
+        "title": "Find your voice",
+        "minutes": 12,
+        "videoUrl": "https://flutter.github.io/assets-for-api-docs/assets/videos/bee.mp4"
+      },
+      {
+        "title": "Characters with something to want",
+        "minutes": 14,
+        "videoUrl": "https://flutter.github.io/assets-for-api-docs/assets/videos/bee.mp4"
+      },
+      {
+        "title": "Shape your narrative",
+        "minutes": 16,
+        "videoUrl": "https://flutter.github.io/assets-for-api-docs/assets/videos/bee.mp4"
+      },
+      {
+        "title": "Revise and share",
+        "minutes": 12,
+        "videoUrl": "https://flutter.github.io/assets-for-api-docs/assets/videos/bee.mp4"
+      }
+    ],
+    "sample": true
+  },
+  {
+    "id": "marketing",
+    "title": "Build a creative business on Instagram",
+    "category": "Marketing",
+    "level": "Beginner",
+    "teacher": "Kabir Shah",
+    "role": "Creative Strategist",
+    "bio": "Kabir works with independent Indian makers on practical content strategy. His workshops focus on authentic communication and sustainable creative businesses.",
+    "image": "design",
+    "description": "Create a content strategy that reflects your work. Plan meaningful posts, tell your maker story and connect with your first community.",
+    "project": "Build a seven-day content calendar for your creative business, with three sample posts and a clear audience.",
+    "students": 0,
+    "rating": 0.0,
+    "lessons": [
+      {
+        "title": "Start with your audience",
+        "minutes": 8,
+        "videoUrl": "https://flutter.github.io/assets-for-api-docs/assets/videos/bee.mp4"
+      },
+      {
+        "title": "Define your content pillars",
+        "minutes": 12,
+        "videoUrl": "https://flutter.github.io/assets-for-api-docs/assets/videos/bee.mp4"
+      },
+      {
+        "title": "Write captions with personality",
+        "minutes": 15,
+        "videoUrl": "https://flutter.github.io/assets-for-api-docs/assets/videos/bee.mp4"
+      },
+      {
+        "title": "Plan a week of content",
+        "minutes": 14,
+        "videoUrl": "https://flutter.github.io/assets-for-api-docs/assets/videos/bee.mp4"
+      },
+      {
+        "title": "Learn from your audience",
+        "minutes": 8,
+        "videoUrl": "https://flutter.github.io/assets-for-api-docs/assets/videos/bee.mp4"
+      }
+    ],
+    "sample": true
+  },
+  {
+    "id": "editorial",
+    "title": "Editorial design: beyond the grid",
+    "category": "Design",
+    "level": "Advanced",
+    "teacher": "Ananya Mehta",
+    "role": "Brand Designer & Creative Director",
+    "bio": "Explore advanced visual systems with independent designer Ananya Mehta.",
+    "image": "design",
+    "description": "Experiment with hierarchy, rhythm and expressive typography. Design a cohesive three-spread editorial story.",
+    "project": "Design three magazine spreads about a local creative community. Include a cover, an opening spread and a feature spread.",
+    "students": 0,
+    "rating": 0.0,
+    "lessons": [
+      {
+        "title": "Visual rhythm",
+        "minutes": 12,
+        "videoUrl": "https://flutter.github.io/assets-for-api-docs/assets/videos/bee.mp4"
+      },
+      {
+        "title": "Expressive type systems",
+        "minutes": 20,
+        "videoUrl": "https://flutter.github.io/assets-for-api-docs/assets/videos/bee.mp4"
+      },
+      {
+        "title": "Break the grid",
+        "minutes": 18,
+        "videoUrl": "https://flutter.github.io/assets-for-api-docs/assets/videos/bee.mp4"
+      },
+      {
+        "title": "Art direction",
+        "minutes": 16,
+        "videoUrl": "https://flutter.github.io/assets-for-api-docs/assets/videos/bee.mp4"
+      },
+      {
+        "title": "Present your editorial",
+        "minutes": 8,
+        "videoUrl": "https://flutter.github.io/assets-for-api-docs/assets/videos/bee.mp4"
+      }
+    ],
+    "sample": true
+  },
+  {
+    "id": "journal",
+    "title": "Creative journaling: a little every day",
+    "category": "Writing",
+    "level": "Beginner",
+    "teacher": "Mira Sen",
+    "role": "Writer & Storytelling Coach",
+    "bio": "Mira helps you make space for a daily writing practice.",
+    "image": "writing",
+    "description": "Make a small, sustainable daily practice. Play with prompts, observations and quick sketches without the pressure of a perfect page.",
+    "project": "Share three journal entries and reflect on what surprised you about your creative practice.",
+    "students": 0,
+    "rating": 0.0,
+    "lessons": [
+      {
+        "title": "Make space for a practice",
+        "minutes": 5,
+        "videoUrl": "https://flutter.github.io/assets-for-api-docs/assets/videos/bee.mp4"
+      },
+      {
+        "title": "Observe and collect",
+        "minutes": 10,
+        "videoUrl": "https://flutter.github.io/assets-for-api-docs/assets/videos/bee.mp4"
+      },
+      {
+        "title": "Play with prompts",
+        "minutes": 12,
+        "videoUrl": "https://flutter.github.io/assets-for-api-docs/assets/videos/bee.mp4"
+      },
+      {
+        "title": "Reflect on your week",
+        "minutes": 8,
+        "videoUrl": "https://flutter.github.io/assets-for-api-docs/assets/videos/bee.mp4"
+      }
+    ],
+    "sample": true
+  },
+  {
+    "id": "free_canva_design",
+    "title": "Graphic design essentials",
+    "category": "Design",
+    "level": "Beginner",
+    "teacher": "Canva Design School",
+    "role": "Official free course",
+    "bio": "Official Canva Design School course covering design fundamentals. The course is hosted and played by Canva.",
+    "image": "design",
+    "description": "Learn design elements and principles, typography, colour theory and mood boards through Canva Design School’s official 53-minute, 10-lesson course.",
+    "project": "Independent Skillshare practice: make a mood board for a neighbourhood café and explain how your type and colour choices support its audience.",
+    "students": 0,
+    "rating": 0.0,
+    "sourceUrl": "https://www.canva.com/design-school/courses/graphic-design-essentials/",
+    "sourceName": "Canva Design School",
+    "sourceFact": "53 minutes · 10 lessons · Beginner · Canva describes this course as free; a free Canva account may be needed for course or certificate features.",
+    "offlineNote": "Videos stay on Canva. Open the official page for Canva’s own viewing and download options.",
+    "providerSyllabus": [
+      "Welcome to Graphic Design Essentials",
+      "Understanding the elements of design",
+      "How to use elements of design",
+      "Understanding the principles of design",
+      "How to use principles of design",
+      "What’s color theory",
+      "How to use color theory",
+      "What is a mood board",
+      "How to make a mood board in Canva",
+      "Course completion"
+    ],
+    "lessons": [
+      {
+        "title": "Complete the official 10-lesson course at Canva",
+        "minutes": 53,
+        "videoUrl": "https://flutter.github.io/assets-for-api-docs/assets/videos/bee.mp4"
+      }
+    ],
+    "externalCourse": true
+  },
+  {
+    "id": "free_canva_social",
+    "title": "Social media mastery",
+    "category": "Marketing",
+    "level": "Beginner",
+    "teacher": "Canva Design School",
+    "role": "Official free course",
+    "bio": "Official Canva course on social content, community and planning. Course videos remain hosted on Canva.",
+    "image": "design",
+    "description": "A 23-minute, 12-lesson course on choosing social channels, setting goals, creating visual posts, planning content and building a community.",
+    "project": "Independent Skillshare practice: plan one week of social posts for a local creative business, with a consistent visual style and a clear goal.",
+    "students": 0,
+    "rating": 0.0,
+    "sourceUrl": "https://www.canva.com/design-school/courses/social-media-mastery/",
+    "sourceName": "Canva Design School",
+    "sourceFact": "23 minutes · 12 lessons. Listed in Canva’s current Design School course catalogue.",
+    "offlineNote": "Videos stay on Canva. Open the official page for Canva’s own viewing and download options.",
+    "providerSyllabus": [
+      "Master social media",
+      "Find your focus",
+      "Set your goals",
+      "Define your style",
+      "Make it visual",
+      "Color, contrast & clarity",
+      "Master your videos",
+      "Tailor your content",
+      "Educate, inspire, entertain",
+      "Plan ahead",
+      "Build your community",
+      "Make your mark"
+    ],
+    "lessons": [
+      {
+        "title": "Complete the official 12-lesson course at Canva",
+        "minutes": 23,
+        "videoUrl": "https://flutter.github.io/assets-for-api-docs/assets/videos/bee.mp4"
+      }
+    ],
+    "externalCourse": true
+  },
+  {
+    "id": "free_openlearn_fiction",
+    "title": "Start writing fiction",
+    "category": "Writing",
+    "level": "Beginner",
+    "teacher": "The Open University · OpenLearn",
+    "role": "Official free course",
+    "bio": "A free introductory course from The Open University. OpenLearn states the course is available under a Creative Commons licence; third-party materials can have separate terms.",
+    "image": "writing",
+    "description": "Learn how writers develop characters, settings and genre. The Open University estimates 12 hours of study and offers course materials for offline use on its course page.",
+    "project": "Independent Skillshare practice: write a short scene introducing a character through a setting, then invite peers to describe the mood it creates.",
+    "students": 0,
+    "rating": 0.0,
+    "sourceUrl": "https://www.open.edu/openlearn/history-the-arts/creative-writing/start-writing-fiction/content-section-0",
+    "sourceName": "Open University · OpenLearn",
+    "sourceFact": "Free · about 12 hours · introductory · character, setting and genre.",
+    "offlineNote": "OpenLearn offers official course downloads such as PDF and EPUB on its course page. Downloads remain subject to the course’s licence and third-party material notices.",
+    "providerSyllabus": [
+      "Introduction",
+      "Character",
+      "Setting",
+      "Genre",
+      "Conclusion"
+    ],
+    "lessons": [
+      {
+        "title": "Study the official course on OpenLearn",
+        "minutes": 720,
+        "videoUrl": "https://flutter.github.io/assets-for-api-docs/assets/videos/bee.mp4"
+      }
+    ],
+    "externalCourse": true
+  },
+  {
+    "id": "free_openlearn_photography",
+    "title": "Picturing the family",
+    "category": "Photography",
+    "level": "Beginner",
+    "teacher": "The Open University · OpenLearn",
+    "role": "Official free course",
+    "bio": "A free Open University course about reading photographs as historical sources. It focuses on visual interpretation, not camera technique.",
+    "image": "photography",
+    "description": "Explore how family photographs can reveal and hide information about the past, and learn to interpret visual sources with care. Estimated study time: 12 hours.",
+    "project": "Independent Skillshare practice: choose a personal photograph and write a caption that separates what is visible from what you infer about its context.",
+    "students": 0,
+    "rating": 0.0,
+    "sourceUrl": "https://www.open.edu/openlearn/history-the-arts/visual-art/picturing-the-family/content-section-0",
+    "sourceName": "Open University · OpenLearn",
+    "sourceFact": "Free · about 12 hours · introductory · photographic interpretation and visual context.",
+    "offlineNote": "OpenLearn offers official course downloads such as PDF and EPUB on its course page. Downloads remain subject to the course’s licence and third-party material notices.",
+    "providerSyllabus": [
+      "Introduction",
+      "Photographs as historical sources",
+      "Reading visual conventions",
+      "Photography and context",
+      "Conclusion"
+    ],
+    "lessons": [
+      {
+        "title": "Study the official course on OpenLearn",
+        "minutes": 720,
+        "videoUrl": "https://flutter.github.io/assets-for-api-docs/assets/videos/bee.mp4"
+      }
+    ],
+    "externalCourse": true
+  },
+  {
+    "id": "free_openlearn_critical_writing",
+    "title": "Creative writing and critical reading",
+    "category": "Writing",
+    "level": "Advanced",
+    "teacher": "The Open University · OpenLearn",
+    "role": "Official free course",
+    "bio": "An advanced free OpenLearn course adapted from The Open University’s MA in Creative Writing.",
+    "image": "writing",
+    "description": "Use close reading to find ideas and techniques for fiction, creative nonfiction, poetry or scriptwriting. The Open University estimates eight hours of study.",
+    "project": "Independent Skillshare practice: annotate a short passage for craft choices, then write a brief scene using one technique you noticed.",
+    "students": 0,
+    "rating": 0.0,
+    "sourceUrl": "https://www.open.edu/openlearn/mod/oucontent/view.php?id=84127",
+    "sourceName": "Open University · OpenLearn",
+    "sourceFact": "Free · about 8 hours · Level 3 advanced.",
+    "offlineNote": "OpenLearn offers official course downloads on its course page. Downloads remain subject to the course’s licence and third-party material notices.",
+    "providerSyllabus": [
+      "Introduction",
+      "About critical reading",
+      "Reading and creative writing",
+      "Reading as a writer",
+      "Writers on reading",
+      "Writing in practice",
+      "Conclusion"
+    ],
+    "lessons": [
+      {
+        "title": "Study the official course on OpenLearn",
+        "minutes": 480,
+        "videoUrl": "https://flutter.github.io/assets-for-api-docs/assets/videos/bee.mp4"
+      }
+    ],
+    "externalCourse": true
+  },
+  {
+    "id": "free_hubspot_digital",
+    "title": "Digital marketing certification",
+    "category": "Marketing",
+    "level": "Beginner",
+    "teacher": "HubSpot Academy",
+    "role": "Official free certification course",
+    "bio": "A free online certification course hosted by HubSpot Academy. Access and certification are managed by HubSpot.",
+    "image": "design",
+    "description": "Build a human-centred digital marketing strategy across content, SEO, social, email and advertising. HubSpot lists 10 lessons, 30 videos, eight quizzes and a 3-hour-24-minute study time.",
+    "project": "Independent Skillshare practice: create a one-page campaign brief for a small Indian creator brand, with audience, channel mix and one success metric.",
+    "students": 0,
+    "rating": 0.0,
+    "sourceUrl": "https://academy.hubspot.com/courses/digital-marketing",
+    "sourceName": "HubSpot Academy",
+    "sourceFact": "Free certification course · 10 lessons · 30 videos · 8 quizzes · about 3 hours 24 minutes.",
+    "offlineNote": "Video access is provided by HubSpot Academy. Check the official course page for its current account and viewing requirements.",
+    "providerSyllabus": [],
+    "lessons": [
+      {
+        "title": "Complete the certification course on HubSpot Academy",
+        "minutes": 204,
+        "videoUrl": "https://flutter.github.io/assets-for-api-docs/assets/videos/bee.mp4"
+      }
+    ],
+    "externalCourse": true
+  },
+  {
+    "id": "free_hubspot_content",
+    "title": "Content marketing certification",
+    "category": "Marketing",
+    "level": "Intermediate",
+    "teacher": "HubSpot Academy",
+    "role": "Official free certification course",
+    "bio": "A free online certification course hosted by HubSpot Academy. Access and certification are managed by HubSpot.",
+    "image": "writing",
+    "description": "Learn content strategy, SEO, planning, creation, promotion and measurement. HubSpot lists 14 lessons, 54 videos, 11 quizzes and an 8-hour-23-minute study time.",
+    "project": "Independent Skillshare practice: outline a month of useful content for a small creative business and explain how each post serves its audience.",
+    "students": 0,
+    "rating": 0.0,
+    "sourceUrl": "https://academy.hubspot.com/courses/content-marketing",
+    "sourceName": "HubSpot Academy",
+    "sourceFact": "Free certification course · 14 lessons · 54 videos · 11 quizzes · about 8 hours 23 minutes.",
+    "offlineNote": "Video access is provided by HubSpot Academy. Check the official course page for its current account and viewing requirements.",
+    "providerSyllabus": [],
+    "lessons": [
+      {
+        "title": "Complete the certification course on HubSpot Academy",
+        "minutes": 503,
+        "videoUrl": "https://flutter.github.io/assets-for-api-docs/assets/videos/bee.mp4"
+      }
+    ],
+    "externalCourse": true
+  },
+  {
+    "id": "free_hubspot_social",
+    "title": "Social media marketing certification",
+    "category": "Marketing",
+    "level": "Intermediate",
+    "teacher": "HubSpot Academy",
+    "role": "Official free certification course",
+    "bio": "A free online certification course hosted by HubSpot Academy. Access and certification are managed by HubSpot.",
+    "image": "photography",
+    "description": "Plan social media strategy, create engaging content, grow reach and measure results. HubSpot lists 10 lessons, 38 videos, 29 quizzes and a 5-hour-18-minute study time.",
+    "project": "Independent Skillshare practice: build a small creator’s social content plan, with a weekly calendar, audience and measures for engagement.",
+    "students": 0,
+    "rating": 0.0,
+    "sourceUrl": "https://academy.hubspot.com/courses/social-media",
+    "sourceName": "HubSpot Academy",
+    "sourceFact": "Free certification course · 10 lessons · 38 videos · 29 quizzes · about 5 hours 18 minutes.",
+    "offlineNote": "Video access is provided by HubSpot Academy. Check the official course page for its current account and viewing requirements.",
+    "providerSyllabus": [],
+    "lessons": [
+      {
+        "title": "Complete the certification course on HubSpot Academy",
+        "minutes": 318,
+        "videoUrl": "https://flutter.github.io/assets-for-api-docs/assets/videos/bee.mp4"
+      }
+    ],
+    "externalCourse": true
+  },
+  {
+    "id": "free_adobe_photos",
+    "title": "Edit your first photo",
+    "category": "Photography",
+    "level": "Beginner",
+    "teacher": "Adobe Learn",
+    "role": "Official free tutorial series",
+    "bio": "Five official Adobe Learn photography-editing videos. The video series is hosted on Adobe Learn; Photoshop is used in the guided exercises.",
+    "image": "photography",
+    "description": "Follow a five-part photo-editing series on cropping and straightening, improving light and color, retouching distractions, creative effects, sharpening and saving.",
+    "project": "Independent Skillshare practice: edit one original photo in stages, then share before/after images and explain two creative choices.",
+    "students": 0,
+    "rating": 0.0,
+    "sourceUrl": "https://www.adobe.com/learn/photoshop/web/photo-editor",
+    "sourceName": "Adobe Learn",
+    "sourceFact": "Five video lessons · Beginner-friendly · Adobe does not list an overall course runtime on this page. The practical exercises use Photoshop.",
+    "durationLabel": "Self-paced",
+    "offlineNote": "Videos are hosted on Adobe Learn. Use any sample-file download provided on the official page and check Adobe’s terms for your use.",
+    "providerSyllabus": [
+      "Crop and straighten",
+      "Improve lighting and color",
+      "Remove unwanted content",
+      "Add creative effects",
+      "Sharpen and save"
+    ],
+    "lessons": [
+      {
+        "title": "Work through the five official Adobe Learn videos",
+        "minutes": 1,
+        "videoUrl": "https://flutter.github.io/assets-for-api-docs/assets/videos/bee.mp4"
+      }
+    ],
+    "externalCourse": true
+  },
+  {
+    "id": "cc_video_cuttool",
+    "title": "A quick video-editing demo",
+    "category": "Design",
+    "level": "Beginner",
+    "teacher": "Binetaa",
+    "role": "VideoCutTool creator",
+    "bio": "A Wikimedia Commons contributor. This short openly licensed demo shows how to trim a video using VideoCutTool.",
+    "image": "design",
+    "description": "A 41-second hands-on demonstration of trimming a clip. Try the same edit with footage you created or are licensed to use.",
+    "project": "Trim one of your own short clips, export it, and share what you changed and why.",
+    "students": 0,
+    "rating": 0.0,
+    "durationLabel": "41 sec",
+    "mediaAttribution": "“VideoCutTool Demonstration” by Binetaa · CC BY-SA 4.0 · used unchanged.",
+    "mediaSourceUrl": "https://commons.wikimedia.org/wiki/File:VideoCutTool_Demonstration.webm",
+    "mediaLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "offlineNote": "This openly licensed sample can be downloaded for offline playback.",
+    "lessons": [
+      {
+        "title": "Trim a clip with VideoCutTool",
+        "minutes": 1,
+        "videoUrl": "https://upload.wikimedia.org/wikipedia/commons/4/43/VideoCutTool_Demonstration.webm"
+      }
+    ],
+    "sample": true
+  },
+  {
+    "id": "cc_photo_basics",
+    "title": "Basics of photography: how to shoot better photos",
+    "category": "Photography",
+    "level": "Beginner",
+    "teacher": "Simpleshow Foundation",
+    "role": "Educational video creator",
+    "bio": "This photography explainer is by Simpleshow Foundation and credits Ralf Roletschek. Shared on Wikimedia Commons under CC BY-SA 3.0.",
+    "image": "photography",
+    "description": "A short introductory explainer on photography basics. The playable version is Wikimedia Commons’ 240p VP9 transcode.",
+    "project": "Take three photos of one subject using different framing or light. Share the images and describe the choice you changed.",
+    "students": 0,
+    "rating": 0.0,
+    "durationLabel": "3m 33s",
+    "mediaAttribution": "“Basics of photography – how you learn to shoot better photos” by Simpleshow Foundation, credited © Ralf Roletschek · CC BY-SA 3.0 · 240p transcode by Wikimedia Commons.",
+    "mediaSourceUrl": "https://commons.wikimedia.org/wiki/File:Basics_of_photography_%E2%80%93_how_you_learn_to_shoot_better_photos.webm",
+    "mediaLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "offlineNote": "This openly licensed sample can be downloaded for offline playback.",
+    "lessons": [
+      {
+        "title": "Photography basics",
+        "minutes": 4,
+        "videoUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/d/d8/Basics_of_photography_%E2%80%93_how_you_learn_to_shoot_better_photos.webm/Basics_of_photography_%E2%80%93_how_you_learn_to_shoot_better_photos.webm.240p.vp9.webm"
+      }
+    ],
+    "sample": true
+  }
+]
